@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FounderHub - Connect, Build, and Grow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Left Navigation -->
+            <nav class="left-nav">
+                <div class="logo">
+                    <h2>FounderHub</h2>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" onclick="showPage('home')" class="nav-link active">Home</a></li>
+                    <li><a href="#" onclick="showPage('projects')" class="nav-link">Projects</a></li>
+                    <li><a href="#" onclick="showPage('ideas')" class="nav-link">Ideas</a></li>
+                    <li><a href="#" onclick="showPage('news')" class="nav-link">News</a></li>
+                    <li><a href="#" onclick="showPage('contact')" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right Signup Menu -->
+            <div class="right-menu">
+                <button class="signup-btn" onclick="openSignupModal()">Sign Up</button>
+                <button class="login-btn" onclick="openLoginModal()">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Welcome to FounderHub</h1>
+                    <p class="tagline">Connect with founders, explore ideas, launch projects, and build your future</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="openSignupModal()">Start Your Journey</button>
+                        <button class="btn btn-secondary" onclick="showPage('projects')">Explore Projects</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#6366f1" opacity="0.2"/>
+                            <circle cx="100" cy="100" r="60" fill="#6366f1" opacity="0.3"/>
+                            <path d="M 100 40 L 140 80 L 120 80 L 120 160 L 80 160 L 80 80 L 60 80 Z" fill="#6366f1"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features">
+                <h2>Why Join FounderHub?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Launch Your Idea</h3>
+                        <p>Turn your brilliant ideas into reality with support from mentors and fellow founders</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Get Funding</h3>
+                        <p>Connect with investors and secure funding for your startup projects</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Build Your Team</h3>
+                        <p>Find talented developers, designers, and co-founders to bring your vision to life</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Learn & Grow</h3>
+                        <p>Access resources, mentorship, and guidance from experienced entrepreneurs</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💼</div>
+                        <h3>Student Opportunities</h3>
+                        <p>Work on exciting projects and gain real-world experience while building your portfolio</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h3>Build Your Network</h3>
+                        <p>Connect with like-minded entrepreneurs, investors, and industry leaders</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats">
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Active Members</p>
+                </div>
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Projects Launched</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Funded Startups</p>
+                </div>
+                <div class="stat-item">
+                    <h3>$10M+</h3>
+                    <p>Total Funding</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Projects Page -->
+        <div id="projects" class="page">
+            <section class="page-header">
+                <h1>Featured Projects</h1>
+                <p>Discover and collaborate on innovative projects from founders and student teams</p>
+            </section>
+
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>AI</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Learning Platform</h3>
+                        <p class="project-category">Educational Tech</p>
+                        <p class="project-description">An intelligent tutoring system powered by AI that personalizes learning experiences for students worldwide.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Alex Johnson</span>
+                            <span class="status">Status: Raising Seed Round</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Education</span>
+                            <span class="tag">SaaS</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>💳</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>FinTech Payment Solution</h3>
+                        <p class="project-category">Financial Technology</p>
+                        <p class="project-description">Seamless payment processing for small businesses with instant settlements and low fees.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Sarah Chen & Team</span>
+                            <span class="status">Status: Series A</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">FinTech</span>
+                            <span class="tag">Payments</span>
+                            <span class="tag">B2B</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>🌱</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Eco-Friendly Marketplace</h3>
+                        <p class="project-category">Sustainability</p>
+                        <p class="project-description">A peer-to-peer marketplace for sustainable and eco-friendly products from small producers.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Emma Green</span>
+                            <span class="status">Status: MVP Ready</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Sustainability</span>
+                            <span class="tag">E-commerce</span>
+                            <span class="tag">B2C</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span>🏥</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>HealthTech Mobile App</h3>
+                        <p class="project-category">Healthcare</p>
+                        <p class="project-description">AI-powered health monitoring app connecting patients with healthcare professionals in real-time.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Dr. Rajesh Patel</span>
+                            <span class="status">Status: Beta Launch</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Healthcare</span>
+                            <span class="tag">Mobile</span>
+                            <span class="tag">AI</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span>🎓</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Developer Bootcamp Platform</h3>
+                        <p class="project-category">EdTech</p>
+                        <p class="project-description">Online coding bootcamp with job placement assistance and industry-backed curriculum.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Code Academy Team</span>
+                            <span class="status">Status: Hiring Instructors</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Education</span>
+                            <span class="tag">Tech</span>
+                            <span class="tag">Bootcamp</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                            <span>🤖</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Automation Tools Suite</h3>
+                        <p class="project-category">SaaS</p>
+                        <p class="project-description">Low-code automation platform for businesses to streamline workflows and improve productivity.</p>
+                        <div class="project-meta">
+                            <span class="founder">Founded by: Tech Innovators Inc.</span>
+                            <span class="status">Status: Open for Partnerships</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">SaaS</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">B2B</span>
+                        </div>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ideas Page -->
+        <div id="ideas" class="page">
+            <section class="page-header">
+                <h1>Startup Ideas Hub</h1>
+                <p>Share your ideas, collaborate with others, and get feedback from the community</p>
+                <button class="btn btn-primary" onclick="openIdeaModal()">Submit Your Idea</button>
+            </section>
+
+            <div class="ideas-container">
+                <div class="idea-card">
+                    <h3>AI-Powered Personal Finance Assistant</h3>
+                    <p class="idea-category">FinTech</p>
+                    <p class="idea-description">An AI chatbot that helps users manage their finances, create budgets, and invest smartly based on their financial goals.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: Michael Torres</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>24</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>8</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>5</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="idea-card">
+                    <h3>Virtual Reality Fitness Platform</h3>
+                    <p class="idea-category">Fitness Tech</p>
+                    <p class="idea-description">Immersive VR workout experiences combining gaming with fitness, making exercise fun and engaging for all ages.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: Lisa Wong</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>42</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>15</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>12</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="idea-card">
+                    <h3>Sustainable Fashion Rental Service</h3>
+                    <p class="idea-category">Fashion Tech</p>
+                    <p class="idea-description">A peer-to-peer platform for renting designer clothes and accessories, reducing fashion waste while making style affordable.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: Sophia Martinez</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>38</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>11</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>9</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="idea-card">
+                    <h3>Mental Health Peer Support Network</h3>
+                    <p class="idea-category">HealthTech</p>
+                    <p class="idea-description">A safe community platform connecting individuals for peer support, combined with AI-powered mental health resources and professional guidance.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: James Kumar</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>56</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>22</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>18</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="idea-card">
+                    <h3>Freelancer Skills Marketplace</h3>
+                    <p class="idea-category">Job Platform</p>
+                    <p class="idea-description">A niche marketplace focused on connecting businesses with freelance professionals, with project management tools built-in.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: Amanda Brown</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>31</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>9</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>7</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="idea-card">
+                    <h3>Real Estate VR Viewing Platform</h3>
+                    <p class="idea-category">PropTech</p>
+                    <p class="idea-description">Virtual reality property tours allowing buyers to explore real estate from anywhere, with AI recommendations based on preferences.</p>
+                    <div class="idea-footer">
+                        <span class="posted-by">Posted by: David Zhang</span>
+                        <div class="idea-actions">
+                            <button class="btn-icon" title="Like">👍 <span>29</span></button>
+                            <button class="btn-icon" title="Comment">💬 <span>7</span></button>
+                            <button class="btn-icon" title="Interested">⭐ <span>6</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- News Page -->
+        <div id="news" class="page">
+            <section class="page-header">
+                <h1>News & Updates</h1>
+                <p>Latest updates, success stories, and insights from the entrepreneurial community</p>
+            </section>
+
+            <div class="news-container">
+                <article class="news-card featured">
+                    <div class="news-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>📰</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">January 5, 2026</span>
+                        <h3>FounderHub Reaches 500 Active Members Milestone</h3>
+                        <p>We're thrilled to announce that our community has grown to 500 active members! This achievement represents the dedication and talent of entrepreneurs and students building the future.</p>
+                        <button class="btn btn-small">Read Full Story</button>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <span class="news-date">January 3, 2026</span>
+                    <h3>Success Story: How Sarah's FinTech Startup Raised $2M in Series A</h3>
+                    <p>In an exclusive interview, founder Sarah Chen shares her journey of building a payment solution for small businesses and successfully securing $2 million in Series A funding from top-tier investors.</p>
+                    <a href="#" class="read-more">Read Story →</a>
+                </article>
+
+                <article class="news-card">
+                    <span class="news-date">December 30, 2025</span>
+                    <h3>New Feature: Project Collaboration Tools Now Available</h3>
+                    <p>We've launched integrated collaboration tools for project teams, including real-time code sharing, video conferencing, and project management features. Learn how to use them in our guide.</p>
+                    <a href="#" class="read-more">View Documentation →</a>
+                </article>
+
+                <article class="news-card">
+                    <span class="news-date">December 28, 2025</span>
+                    <h3>Opportunities: We're Hiring 10 Talented Developers & Designers</h3>
+                    <p>FounderHub is expanding its team and looking for passionate developers and designers to join us. Check out our open positions and help us build the future of entrepreneurship.</p>
+                    <a href="#" class="read-more">View Job Openings →</a>
+                </article>
+
+                <article class="news-card">
+                    <span class="news-date">December 25, 2025</span>
+                    <h3>Weekly Webinar Series Launches: Learn from Successful Founders</h3>
+                    <p>Join our new weekly webinar series where successful entrepreneurs share their experiences, lessons learned, and advice for building startups. Register for free and expand your network!</p>
+                    <a href="#" class="read-more">Register Now →</a>
+                </article>
+
+                <article class="news-card">
+                    <span class="news-date">December 20, 2025</span>
+                    <h3>Student Success: Emma Lands Dream Internship Through FounderHub</h3>
+                    <p>Emma, a college student, found her dream internship at a promising startup through FounderHub's job board. Read about her experience and how the platform helped launch her career.</p>
+                    <a href="#" class="read-more">Read Interview →</a>
+                </article>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <section class="page-header">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you. Contact us with any questions or feedback</p>
+            </section>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Contact Details</h2>
+                    
+                    <div class="contact-item">
+                        <h3>📍 Address</h3>
+                        <p>
+                            FounderHub Headquarters<br>
+                            Tech Innovation Park<br>
+                            San Francisco, CA 94105<br>
+                            United States
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p>
+                            General Inquiries: <a href="mailto:hello@founderhub.io">hello@founderhub.io</a><br>
+                            Support: <a href="mailto:support@founderhub.io">support@founderhub.io</a><br>
+                            Partnerships: <a href="mailto:partners@founderhub.io">partners@founderhub.io</a><br>
+                            Careers: <a href="mailto:careers@founderhub.io">careers@founderhub.io</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>📱 Phone</h3>
+                        <p>
+                            Main: <a href="tel:+14155551234">+1 (415) 555-1234</a><br>
+                            Support: <a href="tel:+14155555678">+1 (415) 555-5678</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>🌐 Social Media</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Instagram</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>🕐 Business Hours</h3>
+                        <p>
+                            Monday - Friday: 9:00 AM - 6:00 PM PST<br>
+                            Saturday - Sunday: Closed<br>
+                            Holidays: Closed
+                        </p>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <h2>Send us a Message</h2>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="partnership">Partnership Inquiry</option>
+                            <option value="investment">Investment Opportunity</option>
+                            <option value="hiring">Hiring Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <div class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-placeholder">
+                    <p>📍 Map will be displayed here</p>
+                    <p>Tech Innovation Park, San Francisco, CA</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSignupModal()">&times;</span>
+            <h2>Create Your Account</h2>
+            <form onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-type">I am a:</label>
+                    <select id="signup-type" name="type" required>
+                        <option value="">Select...</option>
+                        <option value="founder">Founder/Entrepreneur</option>
+                        <option value="student">Student</option>
+                        <option value="investor">Investor</option>
+                        <option value="mentor">Mentor</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                <p class="form-footer">Already have an account? <a href="#" onclick="closeSignupModal(); openLoginModal()">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Welcome Back</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Login</button>
+                <p class="form-footer">Don't have an account? <a href="#" onclick="closeLoginModal(); openSignupModal()">Sign up here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Idea Submission Modal -->
+    <div id="ideaModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeIdeaModal()">&times;</span>
+            <h2>Submit Your Startup Idea</h2>
+            <form onsubmit="handleIdeaSubmit(event)">
+                <div class="form-group">
+                    <label for="idea-title">Idea Title</label>
+                    <input type="text" id="idea-title" name="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="idea-category">Category</label>
+                    <select id="idea-category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="fintech">FinTech</option>
+                        <option value="healthtech">HealthTech</option>
+                        <option value="edtech">EdTech</option>
+                        <option value="ecommerce">E-Commerce</option>
+                        <option value="saas">SaaS</option>
+                        <option value="ai">AI/ML</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="idea-description">Description</label>
+                    <textarea id="idea-description" name="description" rows="5" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="idea-skills">Skills Needed</label>
+                    <input type="text" id="idea-skills" name="skills" placeholder="e.g., Web Development, Design, Marketing">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Idea</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FounderHub</h3>
+                <p>Connecting founders, students, and investors to build the future together.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('projects')">Projects</a></li>
+                    <li><a href="#" onclick="showPage('ideas')">Ideas</a></li>
+                    <li><a href="#" onclick="showPage('news')">News</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FounderHub. All rights reserved. | Designed with ❤️ for Founders</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
